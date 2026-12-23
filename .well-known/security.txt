@@ -1,0 +1,3 @@
+Contact: https://tissuepaperproducts.com/tissue-paper-for-sale
+Preferred-Languages: en, es
+Canonical: https://tissuepaperproducts.com/.well-known/security.txt
