@@ -59,6 +59,7 @@ Spanish versions: append ?lang=es to any page URL.
 - https://sofidel.tissuepaperproducts.com/ — Sofidel-facing network map.
 - https://suzano.tissuepaperproducts.com/ — For Suzano: independent sales presentation (not affiliated with Suzano or Arbex).
 - https://kc.tissuepaperproducts.com/ — For Kimberly-Clark: independent sales presentation (not affiliated with Kimberly-Clark or Arbex).
+- https://arbex.tissuepaperproducts.com/ — For Arbex: independent sales presentation (not affiliated with Arbex, Suzano or Kimberly-Clark).
 - https://co2-calculator.tissuepaperproducts.com/ — fixed transport CO2 calculator.
 - https://tissuepaperapp.com/ — find, compare and cost tissue per sheet.
 - https://bamboopulp.com/ — bamboo pulp research.
