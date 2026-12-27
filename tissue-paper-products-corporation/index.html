@@ -1438,6 +1438,7 @@ function route(){
  try{r=decodeURIComponent(r);}catch(_){}
  if(r.endsWith("/index.html"))r=r.slice(0,-10)||"/";
  if(r.length>1&&r.endsWith("/"))r=r.slice(0,-1);
+ if(r==="/buyer-presentation"){location.replace("/buyer-presentation/"+location.search);return;}
  const found=!!PAGES[r];
  renderNav(found?r:"");
  if(found){$("#app").innerHTML=PAGES[r]();}
@@ -1457,6 +1458,7 @@ document.addEventListener("click",e=>{
  const a=e.target.closest("a[href]");if(!a)return;
  const href=a.getAttribute("href");
  if(!href||!href.startsWith("/")||href.startsWith("//"))return;
+ if(href.startsWith("/buyer-presentation")||/\.pdf($|\?)/.test(href))return; /* static resource: let browser load it, SPA router must not intercept */
  if(a.target==="_blank"||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
  e.preventDefault();
  const url=href+(typeof LANG!=="undefined"&&LANG==="es"?"?lang=es":"");
