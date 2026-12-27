@@ -69,3 +69,6 @@ Spanish versions: append ?lang=es to any page URL.
 tissuepaperproducts.com is a category domain owned since 2017, offered for
 acquisition at price on application (no list price). Enquiries via
 https://tissuepaperproducts.com/tissue-paper-for-sale
+
+## Games
+- [Pipe Roll](https://piperoll.tissuepaperproducts.com/): Free arcade maze game — roll through the pipes, clear every suds dot, and dodge the toilets hunting you.
